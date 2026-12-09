@@ -1,12 +1,16 @@
 body {
-    background-color: goldenrod;
-    ;
+  background: linear-gradient(120deg, #074ae6, #062b66, #2563eb);
+  min-height: 100vh;
+  margin: 0;
+  color: #f8fafc;
+}
+    
 }
 
 #frases {
     font-family: Georgia, 'Times New Roman', Times, serif;
     border-radius: 3px;
-    background-color: rgb(76, 175, 208);
+    background-color: #0ed2f4;
 }
 
 #objetivo {
@@ -15,4 +19,25 @@ body {
     color: rgb(88, 222, 27);
 
 
+}
+
+.lista li {
+    font-family: fantasy;
+    color: blue;
+}
+.lista h3 {
+    margin: 0;
+      font-size: x-large;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-image: linear-gradient(70deg, #439ec5, #e61e50, #f43f5e);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+
+}
+
+header p {
+    font-size: small;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-image: linear-gradient(60deg, #b80d0d, #5510a4, #139920);
 }
