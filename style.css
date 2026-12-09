@@ -22,8 +22,12 @@ body {
 }
 
 .lista li {
-    font-family: fantasy;
-    color: blue;
+    margin: 0%;
+    font-family: Arial, Helvetica, sans-serif;
+    background-image:linear-gradient(120deg, #e6cf1e, #4c0deb, #0ec25f);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
 }
 .lista h3 {
     margin: 0;
@@ -37,7 +41,8 @@ body {
 }
 
 header p {
-    font-size: small;
+    font-size: 1rem;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-    background-image: linear-gradient(60deg, #b80d0d, #5510a4, #139920);
+    width: 300px;
+    max-height: 300px;
 }
