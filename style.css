@@ -1,25 +1,39 @@
 body {
-  background: linear-gradient(120deg, #074ae6, #062b66, #2563eb);
+  background: linear-gradient(150deg, #074ae6, #062b66, #2563eb);
   min-height: 100vh;
   margin: 0;
-  color: #f8fafc;
+  color: #eeeeef;
 }
     
 
 
 #frases {
     font-family: Georgia, 'Times New Roman', Times, serif;
-    border-radius: 3px;
-    background-color: #0ed2f4;
+    background: linear-gradient(90deg, #e61e50, #0ec25f,#626e8b);
+    margin: 0;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    
+
+
+    
+    
 }
 
 #objetivo {
+    width: 3px;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     font-size: medium;
     color: rgb(88, 222, 27);
-
-
 }
+
+.imagem {
+    margin: 0;
+    height: 40px;
+    width: 40px;
+}
+
 
 .lista li {
     margin: 0%;
